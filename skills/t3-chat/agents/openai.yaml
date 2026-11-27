@@ -1,0 +1,5 @@
+interface:
+  display_name: "T3 Chat"
+  short_description: "Discuss or build a task with other agents, each in its own T3 Code thread"
+policy:
+  allow_implicit_invocation: true
